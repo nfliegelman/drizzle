@@ -1963,12 +1963,16 @@
     [
      "2026-12-19T00:51:21Z",
      0.0
+    ],
+    [
+     "2026-12-19T07:45:20Z",
+     0.0
     ]
    ],
    "event_ticker": "KXRAIN-26DEC19",
    "ticker": "KXRAIN-26DEC19-LAX",
    "series": "KXRAIN",
-   "logged_at": "2026-12-19T00:51:21Z",
+   "logged_at": "2026-12-19T07:45:20Z",
    "lead": 1,
    "members": 143,
    "models": {
@@ -2008,7 +2012,7 @@
    "yb": 0.0,
    "ya": 0.01,
    "mid": 0.005,
-   "oi": 10.0,
+   "oi": 70.0,
    "offset": -28800,
    "model_version": "2026-07-24.d2-newrules",
    "cfg": "a3aa639c"
@@ -2026,12 +2030,16 @@
     [
      "2026-12-19T00:51:22Z",
      0.0
+    ],
+    [
+     "2026-12-19T07:45:21Z",
+     0.0
     ]
    ],
    "event_ticker": "KXRAIN-26DEC19",
    "ticker": "KXRAIN-26DEC19-LV",
    "series": "KXRAIN",
-   "logged_at": "2026-12-19T00:51:22Z",
+   "logged_at": "2026-12-19T07:45:21Z",
    "lead": 1,
    "members": 143,
    "models": {
@@ -2152,12 +2160,16 @@
     [
      "2026-12-19T00:51:24Z",
      0.0
+    ],
+    [
+     "2026-12-19T07:46:06Z",
+     0.0
     ]
    ],
    "event_ticker": "KXRAIN-26DEC19",
    "ticker": "KXRAIN-26DEC19-SFO",
    "series": "KXRAIN",
-   "logged_at": "2026-12-19T00:51:24Z",
+   "logged_at": "2026-12-19T07:46:06Z",
    "lead": 1,
    "members": 143,
    "models": {
@@ -2197,7 +2209,7 @@
    "yb": 0.0,
    "ya": 0.01,
    "mid": 0.005,
-   "oi": 36.18,
+   "oi": 82.93,
    "offset": -28800,
    "model_version": "2026-07-24.d2-newrules",
    "cfg": "a3aa639c"
@@ -2278,52 +2290,56 @@
     [
      "2026-12-19T00:51:26Z",
      0.7622
+    ],
+    [
+     "2026-12-19T07:46:08Z",
+     0.6783
     ]
    ],
    "event_ticker": "KXRAIN-26DEC19",
    "ticker": "KXRAIN-26DEC19-SEA",
    "series": "KXRAIN",
-   "logged_at": "2026-12-19T00:51:26Z",
+   "logged_at": "2026-12-19T07:46:08Z",
    "lead": 1,
    "members": 143,
    "models": {
     "gfs025": {
      "n": 31,
-     "wet": 0.871
+     "wet": 1.0
     },
     "ecmwf_ifs025": {
      "n": 51,
-     "wet": 0.8039
+     "wet": 0.7451
     },
     "icon_seamless": {
      "n": 40,
-     "wet": 0.575
+     "wet": 0.325
     },
     "gem_global": {
      "n": 21,
-     "wet": 0.8571
+     "wet": 0.7143
     }
    },
-   "p_raw": 0.7622,
-   "p": 0.7622,
+   "p_raw": 0.6783,
+   "p": 0.6783,
    "curve": {
     "0.05": 0.951,
-    "0.1": 0.9301,
-    "0.2": 0.9021,
-    "0.5": 0.8671,
-    "1.0": 0.7622,
-    "2.0": 0.5664
+    "0.1": 0.9091,
+    "0.2": 0.8881,
+    "0.5": 0.8322,
+    "1.0": 0.6783,
+    "2.0": 0.4545
    },
    "trace_p": 0.0,
    "ref": {
     "nbm_pop_max": 0.62,
     "nbm_pop_day": 1.0,
-    "nbm_precip": 6.1
+    "nbm_precip": 3.7
    },
-   "yb": 0.96,
-   "ya": 0.97,
-   "mid": 0.965,
-   "oi": 5603.01,
+   "yb": 0.95,
+   "ya": 0.96,
+   "mid": 0.955,
+   "oi": 6773.58,
    "offset": -28800,
    "model_version": "2026-07-24.d2-newrules",
    "cfg": "a3aa639c"
