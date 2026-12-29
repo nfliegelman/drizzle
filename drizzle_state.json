@@ -252,1267 +252,6 @@
    "model_version": "2026-07-24.d2-newrules",
    "cfg": "a3aa639c"
   },
-  "NYC|2026-12-28": {
-   "code": "NYC",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:31Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:31Z",
-     1.0
-    ],
-    [
-     "2026-12-28T01:34:33Z",
-     1.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-NYC",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:33Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 1.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 1.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 1.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 1.0
-    }
-   },
-   "p_raw": 1.0,
-   "p": 1.0,
-   "curve": {
-    "0.05": 1.0,
-    "0.1": 1.0,
-    "0.2": 1.0,
-    "0.5": 1.0,
-    "1.0": 1.0,
-    "2.0": 1.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 1.0,
-    "nbm_pop_day": 1.0,
-    "nbm_precip": 46.4
-   },
-   "yb": 0.99,
-   "ya": 1.0,
-   "mid": 0.995,
-   "oi": 10.0,
-   "offset": -18000,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "CHI|2026-12-28": {
-   "code": "CHI",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:32Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:32Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:34:33Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-CHI",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:33Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.007,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 43.0,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "AUS|2026-12-28": {
-   "code": "AUS",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:33Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:33Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:34:34Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-AUS",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:34Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 1004.0,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "MIA|2026-12-28": {
-   "code": "MIA",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:34Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:34Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:34:35Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-MIA",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:35Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.035,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 55.0,
-   "offset": -18000,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "DEN|2026-12-28": {
-   "code": "DEN",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:35Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:35Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:34:35Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-DEN",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:35Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 10.0,
-   "offset": -25200,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "PHIL|2026-12-28": {
-   "code": "PHIL",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:36Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:36Z",
-     1.0
-    ],
-    [
-     "2026-12-28T01:34:36Z",
-     1.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-PHIL",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:36Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 1.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 1.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 1.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 1.0
-    }
-   },
-   "p_raw": 1.0,
-   "p": 1.0,
-   "curve": {
-    "0.05": 1.0,
-    "0.1": 1.0,
-    "0.2": 1.0,
-    "0.5": 1.0,
-    "1.0": 1.0,
-    "2.0": 1.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 1.0,
-    "nbm_pop_day": 1.0,
-    "nbm_precip": 40.0
-   },
-   "yb": 0.99,
-   "ya": 1.0,
-   "mid": 0.995,
-   "oi": 1.0,
-   "offset": -18000,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "LAX|2026-12-28": {
-   "code": "LAX",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:37Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:37Z",
-     0.6503
-    ],
-    [
-     "2026-12-28T01:34:37Z",
-     0.7273
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-LAX",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:37Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.6452
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.9412
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.475
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.8095
-    }
-   },
-   "p_raw": 0.7273,
-   "p": 0.7273,
-   "curve": {
-    "0.05": 0.9091,
-    "0.1": 0.8811,
-    "0.2": 0.8531,
-    "0.5": 0.7692,
-    "1.0": 0.7273,
-    "2.0": 0.5874
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.75,
-    "nbm_pop_day": 0.959,
-    "nbm_precip": 3.1
-   },
-   "yb": 0.83,
-   "ya": 0.84,
-   "mid": 0.835,
-   "oi": 643.47,
-   "offset": -28800,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "LV|2026-12-28": {
-   "code": "LV",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:38Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:38Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:34:37Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-LV",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:37Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.01,
-    "nbm_pop_day": 0.01,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 10.0,
-   "offset": -28800,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "NOLA|2026-12-28": {
-   "code": "NOLA",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:39Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:39Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:34:38Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-NOLA",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:34:38Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 10.0,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "SFO|2026-12-28": {
-   "code": "SFO",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:04:40Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:04:40Z",
-     1.0
-    ],
-    [
-     "2026-12-28T01:35:21Z",
-     1.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-SFO",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:21Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 1.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 1.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 1.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 1.0
-    }
-   },
-   "p_raw": 1.0,
-   "p": 1.0,
-   "curve": {
-    "0.05": 1.0,
-    "0.1": 1.0,
-    "0.2": 1.0,
-    "0.5": 1.0,
-    "1.0": 1.0,
-    "2.0": 1.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.96,
-    "nbm_pop_day": 1.0,
-    "nbm_precip": 14.7
-   },
-   "yb": 0.99,
-   "ya": 1.0,
-   "mid": 0.995,
-   "oi": 360.02,
-   "offset": -28800,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "DC|2026-12-28": {
-   "code": "DC",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:23Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:23Z",
-     0.986
-    ],
-    [
-     "2026-12-28T01:35:22Z",
-     1.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-DC",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:22Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 1.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 1.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 1.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 1.0
-    }
-   },
-   "p_raw": 1.0,
-   "p": 1.0,
-   "curve": {
-    "0.05": 1.0,
-    "0.1": 1.0,
-    "0.2": 1.0,
-    "0.5": 1.0,
-    "1.0": 1.0,
-    "2.0": 1.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 1.0,
-    "nbm_pop_day": 1.0,
-    "nbm_precip": 51.9
-   },
-   "yb": 0.99,
-   "ya": 1.0,
-   "mid": 0.995,
-   "oi": 11.0,
-   "offset": -18000,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "SEA|2026-12-28": {
-   "code": "SEA",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:24Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:24Z",
-     0.7692
-    ],
-    [
-     "2026-12-28T01:35:22Z",
-     0.6364
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-SEA",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:22Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.6452
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.5294
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.875
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.4286
-    }
-   },
-   "p_raw": 0.6364,
-   "p": 0.6364,
-   "curve": {
-    "0.05": 0.9441,
-    "0.1": 0.9021,
-    "0.2": 0.8811,
-    "0.5": 0.7972,
-    "1.0": 0.6364,
-    "2.0": 0.4056
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.59,
-    "nbm_pop_day": 0.997,
-    "nbm_precip": 4.1
-   },
-   "yb": 0.93,
-   "ya": 0.94,
-   "mid": 0.935,
-   "oi": 516.76,
-   "offset": -28800,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "BOS|2026-12-28": {
-   "code": "BOS",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:38Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:38Z",
-     1.0
-    ],
-    [
-     "2026-12-28T01:35:23Z",
-     1.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-BOS",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:23Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 1.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 1.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 1.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 1.0
-    }
-   },
-   "p_raw": 1.0,
-   "p": 1.0,
-   "curve": {
-    "0.05": 1.0,
-    "0.1": 1.0,
-    "0.2": 1.0,
-    "0.5": 1.0,
-    "1.0": 1.0,
-    "2.0": 1.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 1.0,
-    "nbm_pop_day": 1.0,
-    "nbm_precip": 65.5
-   },
-   "yb": 0.99,
-   "ya": 1.0,
-   "mid": 0.995,
-   "oi": 11.0,
-   "offset": -18000,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "PHX|2026-12-28": {
-   "code": "PHX",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:39Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:39Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:35:24Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-PHX",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:24Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 10.0,
-   "offset": -25200,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "ATL|2026-12-28": {
-   "code": "ATL",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:40Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:40Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:35:24Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-ATL",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:24Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.2098,
-    "0.1": 0.0699,
-    "0.2": 0.007,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 290.55,
-   "offset": -18000,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "MIN|2026-12-28": {
-   "code": "MIN",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:41Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:41Z",
-     0.2587
-    ],
-    [
-     "2026-12-28T01:35:25Z",
-     0.3287
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-MIN",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:25Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.3226
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.4902
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.125
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.3333
-    }
-   },
-   "p_raw": 0.3287,
-   "p": 0.3287,
-   "curve": {
-    "0.05": 0.8112,
-    "0.1": 0.7343,
-    "0.2": 0.6783,
-    "0.5": 0.5175,
-    "1.0": 0.3287,
-    "2.0": 0.0769
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.52,
-    "nbm_pop_day": 0.954,
-    "nbm_precip": 1.6
-   },
-   "yb": 0.54,
-   "ya": 0.55,
-   "mid": 0.545,
-   "oi": 1119.53,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "DAL|2026-12-28": {
-   "code": "DAL",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:42Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:42Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:35:26Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-DAL",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:26Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 10.0,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "SATX|2026-12-28": {
-   "code": "SATX",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:43Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:43Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:35:26Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-SATX",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:26Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 175.52,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
-  "HOU|2026-12-28": {
-   "code": "HOU",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:44Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:44Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:35:27Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-HOU",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:27Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 30.0,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c",
-   "gated": "station rules text"
-  },
-  "OKC|2026-12-28": {
-   "code": "OKC",
-   "target": "2026-12-28",
-   "first_logged": "2026-12-27T18:05:45Z",
-   "plays": [],
-   "p_hist": [
-    [
-     "2026-12-27T18:05:45Z",
-     0.0
-    ],
-    [
-     "2026-12-28T01:35:28Z",
-     0.0
-    ]
-   ],
-   "event_ticker": "KXRAIN-26DEC28",
-   "ticker": "KXRAIN-26DEC28-OKC",
-   "series": "KXRAIN",
-   "logged_at": "2026-12-28T01:35:28Z",
-   "lead": 1,
-   "members": 143,
-   "models": {
-    "gfs025": {
-     "n": 31,
-     "wet": 0.0
-    },
-    "ecmwf_ifs025": {
-     "n": 51,
-     "wet": 0.0
-    },
-    "icon_seamless": {
-     "n": 40,
-     "wet": 0.0
-    },
-    "gem_global": {
-     "n": 21,
-     "wet": 0.0
-    }
-   },
-   "p_raw": 0.0,
-   "p": 0.0,
-   "curve": {
-    "0.05": 0.0,
-    "0.1": 0.0,
-    "0.2": 0.0,
-    "0.5": 0.0,
-    "1.0": 0.0,
-    "2.0": 0.0
-   },
-   "trace_p": 0.0,
-   "ref": {
-    "nbm_pop_max": 0.0,
-    "nbm_pop_day": 0.0,
-    "nbm_precip": 0.0
-   },
-   "yb": 0.0,
-   "ya": 0.01,
-   "mid": 0.005,
-   "oi": 10.0,
-   "offset": -21600,
-   "model_version": "2026-07-24.d2-newrules",
-   "cfg": "a3aa639c"
-  },
   "NYC|2026-12-29": {
    "code": "NYC",
    "target": "2026-12-29",
@@ -2764,6 +1503,1187 @@
    "ref": {
     "nbm_pop_max": 0.0,
     "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "NYC|2026-12-30": {
+   "code": "NYC",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:58:45Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:58:45Z",
+     0.6643
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-NYC",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:58:45Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.3871
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.7255
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.9
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.4762
+    }
+   },
+   "p_raw": 0.6643,
+   "p": 0.6643,
+   "curve": {
+    "0.05": 0.9231,
+    "0.1": 0.9091,
+    "0.2": 0.9091,
+    "0.5": 0.8252,
+    "1.0": 0.6643,
+    "2.0": 0.3497
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.44,
+    "nbm_pop_day": 0.867,
+    "nbm_precip": 1.4
+   },
+   "yb": 0.79,
+   "ya": 0.83,
+   "mid": 0.81,
+   "oi": 4512.41,
+   "offset": -18000,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "CHI|2026-12-30": {
+   "code": "CHI",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:58:46Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:58:46Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-CHI",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:58:46Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "AUS|2026-12-30": {
+   "code": "AUS",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:58:47Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:58:47Z",
+     0.007
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-AUS",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:58:47Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0196
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.007,
+   "p": 0.007,
+   "curve": {
+    "0.05": 0.2587,
+    "0.1": 0.1748,
+    "0.2": 0.0769,
+    "0.5": 0.014,
+    "1.0": 0.007,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.03,
+    "nbm_pop_day": 0.123,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "MIA|2026-12-30": {
+   "code": "MIA",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:58:48Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:58:48Z",
+     0.4406
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-MIA",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:58:48Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0968
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.8039
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.175
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.5714
+    }
+   },
+   "p_raw": 0.4406,
+   "p": 0.4406,
+   "curve": {
+    "0.05": 0.7762,
+    "0.1": 0.7483,
+    "0.2": 0.6923,
+    "0.5": 0.5804,
+    "1.0": 0.4406,
+    "2.0": 0.3357
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.15,
+    "nbm_pop_day": 0.754,
+    "nbm_precip": 0.3
+   },
+   "yb": 0.53,
+   "ya": 0.64,
+   "mid": 0.585,
+   "oi": 2576.2,
+   "offset": -18000,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "DEN|2026-12-30": {
+   "code": "DEN",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:58:49Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:58:49Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-DEN",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:58:49Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.014,
+    "0.1": 0.007,
+    "0.2": 0.007,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -25200,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "PHIL|2026-12-30": {
+   "code": "PHIL",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:58:50Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:58:50Z",
+     0.7552
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-PHIL",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:58:50Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.5806
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.8627
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.95
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.381
+    }
+   },
+   "p_raw": 0.7552,
+   "p": 0.7552,
+   "curve": {
+    "0.05": 0.986,
+    "0.1": 0.986,
+    "0.2": 0.986,
+    "0.5": 0.8811,
+    "1.0": 0.7552,
+    "2.0": 0.3427
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.49,
+    "nbm_pop_day": 0.961,
+    "nbm_precip": 1.7
+   },
+   "yb": 0.91,
+   "ya": 0.92,
+   "mid": 0.915,
+   "oi": 367.49,
+   "offset": -18000,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "LAX|2026-12-30": {
+   "code": "LAX",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:58:51Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:58:51Z",
+     1.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-LAX",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:58:51Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 1.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 1.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 1.0
+    }
+   },
+   "p_raw": 1.0,
+   "p": 1.0,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 1.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.69,
+    "nbm_pop_day": 1.0,
+    "nbm_precip": 12.4
+   },
+   "yb": 0.98,
+   "ya": 0.99,
+   "mid": 0.985,
+   "oi": 673.19,
+   "offset": -28800,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "LV|2026-12-30": {
+   "code": "LV",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:34Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:34Z",
+     0.0979
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-LV",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:34Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0645
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.3
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0979,
+   "p": 0.0979,
+   "curve": {
+    "0.05": 0.3217,
+    "0.1": 0.2517,
+    "0.2": 0.2308,
+    "0.5": 0.1538,
+    "1.0": 0.0979,
+    "2.0": 0.049
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.06,
+    "nbm_pop_day": 0.558,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.02,
+   "ya": 0.03,
+   "mid": 0.025,
+   "oi": 989.25,
+   "offset": -28800,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "NOLA|2026-12-30": {
+   "code": "NOLA",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:35Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:35Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-NOLA",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:35Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.1678,
+    "0.1": 0.0769,
+    "0.2": 0.0559,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.01,
+    "nbm_pop_day": 0.01,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "SFO|2026-12-30": {
+   "code": "SFO",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:36Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:36Z",
+     1.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-SFO",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:36Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 1.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 1.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 1.0
+    }
+   },
+   "p_raw": 1.0,
+   "p": 1.0,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 1.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.9,
+    "nbm_pop_day": 1.0,
+    "nbm_precip": 19.8
+   },
+   "yb": 0.98,
+   "ya": 1.0,
+   "mid": 0.99,
+   "oi": 2.04,
+   "offset": -28800,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "DC|2026-12-30": {
+   "code": "DC",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:37Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:37Z",
+     0.0699
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-DC",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:37Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.129
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0196
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.2381
+    }
+   },
+   "p_raw": 0.0699,
+   "p": 0.0699,
+   "curve": {
+    "0.05": 0.993,
+    "0.1": 0.9441,
+    "0.2": 0.8252,
+    "0.5": 0.3357,
+    "1.0": 0.0699,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.57,
+    "nbm_pop_day": 0.701,
+    "nbm_precip": 0.3
+   },
+   "yb": 0.15,
+   "ya": 0.16,
+   "mid": 0.155,
+   "oi": 1202.21,
+   "offset": -18000,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "SEA|2026-12-30": {
+   "code": "SEA",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:38Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:38Z",
+     0.9371
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-SEA",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:38Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.9216
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.925
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.9048
+    }
+   },
+   "p_raw": 0.9371,
+   "p": 0.9371,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 0.9371,
+    "2.0": 0.7483
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.5,
+    "nbm_pop_day": 0.995,
+    "nbm_precip": 2.8
+   },
+   "yb": 0.9,
+   "ya": 0.91,
+   "mid": 0.905,
+   "oi": 2297.0,
+   "offset": -28800,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "BOS|2026-12-30": {
+   "code": "BOS",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:39Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:39Z",
+     0.1329
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-BOS",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:39Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.129
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.098
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.225
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0476
+    }
+   },
+   "p_raw": 0.1329,
+   "p": 0.1329,
+   "curve": {
+    "0.05": 0.7692,
+    "0.1": 0.6434,
+    "0.2": 0.5734,
+    "0.5": 0.3077,
+    "1.0": 0.1329,
+    "2.0": 0.007
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.17,
+    "nbm_pop_day": 0.738,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.34,
+   "ya": 0.35,
+   "mid": 0.345,
+   "oi": 427.5,
+   "offset": -18000,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "PHX|2026-12-30": {
+   "code": "PHX",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:40Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:40Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-PHX",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:40Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.01,
+    "nbm_pop_day": 0.19,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -25200,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "ATL|2026-12-30": {
+   "code": "ATL",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T19:59:41Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T19:59:41Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-ATL",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T19:59:41Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -18000,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "MIN|2026-12-30": {
+   "code": "MIN",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T20:00:24Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T20:00:24Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-MIN",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T20:00:24Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.3357,
+    "0.1": 0.1888,
+    "0.2": 0.1608,
+    "0.5": 0.007,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "DAL|2026-12-30": {
+   "code": "DAL",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T20:00:25Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T20:00:25Z",
+     0.014
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-DAL",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T20:00:25Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0392
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.014,
+   "p": 0.014,
+   "curve": {
+    "0.05": 0.3077,
+    "0.1": 0.2448,
+    "0.2": 0.2308,
+    "0.5": 0.0909,
+    "1.0": 0.014,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.01,
+    "nbm_pop_day": 0.077,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 314.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "SATX|2026-12-30": {
+   "code": "SATX",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T20:00:26Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T20:00:26Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-SATX",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T20:00:26Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.0559,
+    "0.1": 0.021,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.01,
+    "nbm_pop_day": 0.068,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c"
+  },
+  "HOU|2026-12-30": {
+   "code": "HOU",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T20:00:27Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T20:00:27Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-HOU",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T20:00:27Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.2098,
+    "0.1": 0.1259,
+    "0.2": 0.1189,
+    "0.5": 0.021,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.01,
+    "nbm_pop_day": 0.114,
+    "nbm_precip": 0.0
+   },
+   "yb": 0.0,
+   "ya": 0.01,
+   "mid": 0.005,
+   "oi": 0.0,
+   "offset": -21600,
+   "model_version": "2026-07-24.d2-newrules",
+   "cfg": "a3aa639c",
+   "gated": "station rules text"
+  },
+  "OKC|2026-12-30": {
+   "code": "OKC",
+   "target": "2026-12-30",
+   "first_logged": "2026-12-29T20:00:28Z",
+   "plays": [],
+   "p_hist": [
+    [
+     "2026-12-29T20:00:28Z",
+     0.0
+    ]
+   ],
+   "event_ticker": "KXRAIN-26DEC30",
+   "ticker": "KXRAIN-26DEC30-OKC",
+   "series": "KXRAIN",
+   "logged_at": "2026-12-29T20:00:28Z",
+   "lead": 1,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "p_raw": 0.0,
+   "p": 0.0,
+   "curve": {
+    "0.05": 0.0559,
+    "0.1": 0.035,
+    "0.2": 0.028,
+    "0.5": 0.014,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "ref": {
+    "nbm_pop_max": 0.01,
+    "nbm_pop_day": 0.049,
     "nbm_precip": 0.0
    },
    "yb": 0.0,
@@ -184663,6 +184583,1187 @@
     ],
     [
      "2026-12-27T01:01:24Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "NYC",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "1.98",
+   "amount": 1.98,
+   "trace": false,
+   "p": 1.0,
+   "p_raw": 1.0,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 1.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 1.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 1.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 1.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 1.0,
+    "nbm_pop_day": 1.0,
+    "nbm_precip": 46.4
+   },
+   "mid": 0.995,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:31Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:31Z",
+     1.0
+    ],
+    [
+     "2026-12-28T01:34:33Z",
+     1.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "CHI",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.007,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:32Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:32Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:34:33Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "AUS",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:33Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:33Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:34:34Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "MIA",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.035,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:34Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:34Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:34:35Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "DEN",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:35Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:35Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:34:35Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "PHIL",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "0.98",
+   "amount": 0.98,
+   "trace": false,
+   "p": 1.0,
+   "p_raw": 1.0,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 1.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 1.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 1.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 1.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 1.0,
+    "nbm_pop_day": 1.0,
+    "nbm_precip": 40.0
+   },
+   "mid": 0.995,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:36Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:36Z",
+     1.0
+    ],
+    [
+     "2026-12-28T01:34:36Z",
+     1.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "LAX",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "0.04",
+   "amount": 0.04,
+   "trace": false,
+   "p": 0.7273,
+   "p_raw": 0.7273,
+   "curve": {
+    "0.05": 0.9091,
+    "0.1": 0.8811,
+    "0.2": 0.8531,
+    "0.5": 0.7692,
+    "1.0": 0.7273,
+    "2.0": 0.5874
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.6452
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.9412
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.475
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.8095
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.75,
+    "nbm_pop_day": 0.959,
+    "nbm_precip": 3.1
+   },
+   "mid": 0.835,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:37Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:37Z",
+     0.6503
+    ],
+    [
+     "2026-12-28T01:34:37Z",
+     0.7273
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "LV",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.01,
+    "nbm_pop_day": 0.01,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:38Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:38Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:34:37Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "NOLA",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:39Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:39Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:34:38Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "SFO",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "1.00",
+   "amount": 1.0,
+   "trace": false,
+   "p": 1.0,
+   "p_raw": 1.0,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 1.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 1.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 1.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 1.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.96,
+    "nbm_pop_day": 1.0,
+    "nbm_precip": 14.7
+   },
+   "mid": 0.995,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:04:40Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:04:40Z",
+     1.0
+    ],
+    [
+     "2026-12-28T01:35:21Z",
+     1.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "DC",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "2.35",
+   "amount": 2.35,
+   "trace": false,
+   "p": 1.0,
+   "p_raw": 1.0,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 1.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 1.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 1.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 1.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 1.0,
+    "nbm_pop_day": 1.0,
+    "nbm_precip": 51.9
+   },
+   "mid": 0.995,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:23Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:23Z",
+     0.986
+    ],
+    [
+     "2026-12-28T01:35:22Z",
+     1.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "SEA",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "0.10",
+   "amount": 0.1,
+   "trace": false,
+   "p": 0.6364,
+   "p_raw": 0.6364,
+   "curve": {
+    "0.05": 0.9441,
+    "0.1": 0.9021,
+    "0.2": 0.8811,
+    "0.5": 0.7972,
+    "1.0": 0.6364,
+    "2.0": 0.4056
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.6452
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.5294
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.875
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.4286
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.59,
+    "nbm_pop_day": 0.997,
+    "nbm_precip": 4.1
+   },
+   "mid": 0.935,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:24Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:24Z",
+     0.7692
+    ],
+    [
+     "2026-12-28T01:35:22Z",
+     0.6364
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "BOS",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "2.06",
+   "amount": 2.06,
+   "trace": false,
+   "p": 1.0,
+   "p_raw": 1.0,
+   "curve": {
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.2": 1.0,
+    "0.5": 1.0,
+    "1.0": 1.0,
+    "2.0": 1.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 1.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 1.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 1.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 1.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 1.0,
+    "nbm_pop_day": 1.0,
+    "nbm_precip": 65.5
+   },
+   "mid": 0.995,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:38Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:38Z",
+     1.0
+    ],
+    [
+     "2026-12-28T01:35:23Z",
+     1.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "PHX",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:39Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:39Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:35:24Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "ATL",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.2098,
+    "0.1": 0.0699,
+    "0.2": 0.007,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:40Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:40Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:35:24Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "MIN",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 1,
+   "exp_val": "0.02",
+   "amount": 0.02,
+   "trace": false,
+   "p": 0.3287,
+   "p_raw": 0.3287,
+   "curve": {
+    "0.05": 0.8112,
+    "0.1": 0.7343,
+    "0.2": 0.6783,
+    "0.5": 0.5175,
+    "1.0": 0.3287,
+    "2.0": 0.0769
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.3226
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.4902
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.125
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.3333
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.52,
+    "nbm_pop_day": 0.954,
+    "nbm_precip": 1.6
+   },
+   "mid": 0.545,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:41Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:41Z",
+     0.2587
+    ],
+    [
+     "2026-12-28T01:35:25Z",
+     0.3287
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "DAL",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:42Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:42Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:35:26Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "SATX",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:43Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:43Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:35:26Z",
+     0.0
+    ]
+   ],
+   "plays": []
+  },
+  {
+   "code": "HOU",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:44Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:44Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:35:27Z",
+     0.0
+    ]
+   ],
+   "plays": [],
+   "gated": "station rules text"
+  },
+  {
+   "code": "OKC",
+   "target": "2026-12-28",
+   "lead": 1,
+   "outcome": 0,
+   "exp_val": "0.00",
+   "amount": 0.0,
+   "trace": false,
+   "p": 0.0,
+   "p_raw": 0.0,
+   "curve": {
+    "0.05": 0.0,
+    "0.1": 0.0,
+    "0.2": 0.0,
+    "0.5": 0.0,
+    "1.0": 0.0,
+    "2.0": 0.0
+   },
+   "trace_p": 0.0,
+   "members": 143,
+   "models": {
+    "gfs025": {
+     "n": 31,
+     "wet": 0.0
+    },
+    "ecmwf_ifs025": {
+     "n": 51,
+     "wet": 0.0
+    },
+    "icon_seamless": {
+     "n": 40,
+     "wet": 0.0
+    },
+    "gem_global": {
+     "n": 21,
+     "wet": 0.0
+    }
+   },
+   "ref": {
+    "nbm_pop_max": 0.0,
+    "nbm_pop_day": 0.0,
+    "nbm_precip": 0.0
+   },
+   "mid": 0.005,
+   "model_version": "2026-07-24.d2-newrules",
+   "first_logged": "2026-12-27T18:05:45Z",
+   "cfg": "a3aa639c",
+   "p_hist": [
+    [
+     "2026-12-27T18:05:45Z",
+     0.0
+    ],
+    [
+     "2026-12-28T01:35:28Z",
      0.0
     ]
    ],
